@@ -1,0 +1,15 @@
+\begin{tabular}{lrrr}
+\hline
+Model & 5-fold & Leave-country-out & Expanding window \\
+\hline
+OLS, all 19 features & -0.030 & -0.022 & -0.054 \\
+Ridge, El Niño only & -0.009 & -0.004 & -0.004 \\
+Ridge, weather only & 0.000 & -0.005 & -0.004 \\
+Ridge, all features & -0.003 & -0.005 & -0.003 \\
+Ridge, 4 core features, squared + interactions & -0.002 & -0.004 & -0.007 \\
+Decision tree & -0.025 & -0.094 & -0.092 \\
+Random forest & -0.039 & -0.059 & -0.033 \\
+Gradient boosting & -0.083 & -0.084 & -0.109 \\
+Neural network & -0.158 & -0.167 & -0.385 \\
+\hline
+\end{tabular}

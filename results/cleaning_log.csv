@@ -1,0 +1,7 @@
+step,rows
+"FAOSTAT tea records, all areas and elements, 1961-2024",13620
+"records left without aggregates, duplicate China, dissolved states; 1981-2024",6100
+country-years from 1991 (after the made-tea / green-leaf break),1605
+... of which with both production and area,1605
+"country-years in the 27 countries kept (>= 1,000 ha, with coordinates)",917
+country-years with a usable target (>= 3 earlier years),836

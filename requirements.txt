@@ -1,0 +1,7 @@
+# Python >= 3.10. Tested with Python 3.10 (pandas 2.3, scikit-learn 1.7) and Python 3.13 (pandas 3.0, scikit-learn 1.9).
+numpy>=1.26
+pandas>=2.2
+scipy>=1.10
+scikit-learn>=1.4
+matplotlib>=3.7
+requests>=2.31

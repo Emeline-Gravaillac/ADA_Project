@@ -1,0 +1,4 @@
+inputs,skill,length-scales,noise share
+heat only,0.5251519244312175,tmax 1.93,0.1568758329058086
+heat + Q1 rain,0.49350028499886345,"tmax 1.56, rain_q1 2.97",0.12791925747544772
+heat + Q1 + Q4 rain,0.520434807015432,"tmax 1.48, rain_q1 100.00, rain_q4 4.10",0.1084167723287429
